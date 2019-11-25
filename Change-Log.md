@@ -21,3 +21,16 @@ _Custom Advancements and Achievements are in the works and will roll-out here so
 _Updated Server Button with Server IP._  
 _Update to Discord Button will Occur in Next Release (WIP)._  
 Hovering Over Release Version should allow you to goto the Files Page for this pack (WIP).
+
+
+_**V0.0.5 Change Log**_  
+_Updated All Mods_  
+_**Added in Several New Mods:**_  
+_1. Project Red (All)_  
+_2. Better Railroads_  
+_3. Railcraft_  
+_4. Rails Plus_  
+_5. Forge MultiPart CBE_  
+_6. McJtyCore_  
+_7. CodeChickenLib_  
+_**All Files Listed Above are Required Dependency's**_
